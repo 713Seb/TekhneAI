@@ -1,0 +1,37 @@
+# Netlify applies these headers to every response.
+# Docs: https://docs.netlify.com/routing/headers/
+
+/*
+  # Force HTTPS for a year + preload + apply to subdomains.
+  # After you verify everything works, submit the domain to https://hstspreload.org
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+
+  # Disallow other sites from framing tekhneai.com (clickjacking protection).
+  X-Frame-Options: DENY
+
+  # Prevent browsers from guessing file types.
+  X-Content-Type-Options: nosniff
+
+  # Limit what the Referer header leaks to other sites.
+  Referrer-Policy: strict-origin-when-cross-origin
+
+  # Disable sensitive browser APIs we don't use.
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=(), interest-cohort=()
+
+  # Cross-Origin isolation — safe defaults for a static site.
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+
+  # Content Security Policy.
+  # 'unsafe-inline' is required for inline <style> and <script> currently in the page.
+  # Google reCAPTCHA requires script-src + frame-src allowances on google.com/gstatic.com.
+  # Tighten once scripts/styles are moved to external files.
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'self'; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; frame-ancestors 'none'; object-src 'none'
+
+# Long cache for images since we fingerprint-version them manually by filename changes.
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+# Short cache for HTML so deploys propagate fast.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate

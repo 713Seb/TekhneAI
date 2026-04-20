@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TekhneAI — Logo Preview</title>
+<style>
+  :root {
+    --bg: #1f1f1f;
+    --fg: #ffffff;
+    --muted: #b8b8b8;
+    --card: #181818;
+    --line: rgba(255, 255, 255, 0.12);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  body { padding: 48px 24px 80px; }
+  .page { max-width: 1080px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.4px; }
+  .intro { color: var(--muted); font-size: 15px; margin: 0 0 36px; max-width: 560px; line-height: 1.55; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px 24px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    min-height: 150px;
+  }
+  .card .logo-slot {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+  .card svg { height: 40px; width: auto; display: block; }
+  .card .meta { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+  .card .name { font-size: 13px; color: var(--fg); font-weight: 600; }
+  .card .desc { font-size: 12px; color: var(--muted); }
+  .card .num { font-size: 11px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; border: 1px solid var(--line); padding: 2px 7px; border-radius: 999px; }
+
+  /* Light-background preview row for readability test */
+  .on-light {
+    background: #f4f4f4;
+    color: #111;
+    border-color: transparent;
+  }
+  .on-light .name { color: #111; }
+  .on-light .desc { color: #555; }
+  .on-light .num { color: #555; border-color: #ddd; }
+
+  .section-title {
+    font-size: 13px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 42px 0 14px;
+  }
+</style>
+
+<!-- Tighter display typeface options. Kept optional — everything still works on system fonts. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="page">
+  <h1>TekhneAI &mdash; logo options</h1>
+  <p class="intro">Twelve variations of the wordmark. Pick a number — I'll drop it into the site. All options keep the clean, modern look. Bottom row previews the winner against a light background in case you need a light-mode version later.</p>
+
+  <div class="section-title">Color &amp; shade</div>
+  <div class="grid">
+
+    <!-- 01: Current (reference) -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="#3a3a3a">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Current &mdash; dark gray AI</span><span class="num">01</span></div>
+      <div class="desc">Reference. AI nearly invisible on dark bg.</div>
+    </div>
+
+    <!-- 02: Muted AI -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="#b8b8b8">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Soft gray AI</span><span class="num">02</span></div>
+      <div class="desc">#b8b8b8 &mdash; matches site muted tone.</div>
+    </div>
+
+    <!-- 03: Semi-white -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="#ffffff" opacity="0.55">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">55% white AI</span><span class="num">03</span></div>
+      <div class="desc">Subtle hierarchy, no color shift.</div>
+    </div>
+
+    <!-- 04: Amber accent -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="#f5a623">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Amber AI</span><span class="num">04</span></div>
+      <div class="desc">#f5a623 &mdash; warm, industrial, commanding.</div>
+    </div>
+
+    <!-- 05: Electric blue -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="#4db8ff">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Electric blue AI</span><span class="num">05</span></div>
+      <div class="desc">#4db8ff &mdash; tech-forward, modern.</div>
+    </div>
+
+    <!-- 06: Mint -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="#5eead4">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Teal AI</span><span class="num">06</span></div>
+      <div class="desc">#5eead4 &mdash; fresh, money-positive feel.</div>
+    </div>
+
+  </div>
+
+  <div class="section-title">Typography &amp; weight</div>
+  <div class="grid">
+
+    <!-- 07: Thin AI -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" letter-spacing="-2">
+            <tspan fill="#ffffff" font-weight="700">Tekhne</tspan><tspan fill="#ffffff" font-weight="300">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Bold + thin AI</span><span class="num">07</span></div>
+      <div class="desc">Weight contrast only, all-white.</div>
+    </div>
+
+    <!-- 08: Space Grotesk -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 340 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="'Space Grotesk', sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="#5eead4">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Space Grotesk + teal</span><span class="num">08</span></div>
+      <div class="desc">Display typeface, slightly techy character.</div>
+    </div>
+
+    <!-- 09: Mono AI -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 340 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="'Inter', sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5">
+            <tspan fill="#ffffff">Tekhne</tspan>
+          </text>
+          <text x="225" y="60" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="52" font-weight="700" fill="#4db8ff">AI</text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Inter + monospace AI</span><span class="num">09</span></div>
+      <div class="desc">Mono for AI nods to code/engineering.</div>
+    </div>
+
+    <!-- 10: Italic AI -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="#ffffff" font-style="italic" font-weight="500" opacity="0.75">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Italic AI, lighter</span><span class="num">10</span></div>
+      <div class="desc">Subtle hierarchy via style, not color.</div>
+    </div>
+
+  </div>
+
+  <div class="section-title">Stylistic treatments</div>
+  <div class="grid">
+
+    <!-- 11: Outlined AI -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 340 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">Tekhne</tspan><tspan fill="none" stroke="#ffffff" stroke-width="2">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Outlined AI</span><span class="num">11</span></div>
+      <div class="desc">Transparent fill, white stroke. Editorial.</div>
+    </div>
+
+    <!-- 12: Dot separator + colored AI -->
+    <div class="card">
+      <div class="logo-slot">
+        <svg viewBox="0 0 360 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#ffffff">tekhne</tspan><tspan fill="#f5a623" dx="2">.</tspan><tspan fill="#ffffff" dx="2">ai</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">tekhne.ai &mdash; lowercase</span><span class="num">12</span></div>
+      <div class="desc">Domain-style wordmark, amber accent dot.</div>
+    </div>
+
+  </div>
+
+  <div class="section-title">Light-background test</div>
+  <div class="grid">
+    <!-- Same top pick candidates against light bg -->
+    <div class="card on-light">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#111111">Tekhne</tspan><tspan fill="#f5a623">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Amber AI on light</span><span class="num">04*</span></div>
+      <div class="desc">Check amber holds up on white.</div>
+    </div>
+
+    <div class="card on-light">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#111111">Tekhne</tspan><tspan fill="#0ea5e9">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Blue AI on light (darker)</span><span class="num">05*</span></div>
+      <div class="desc">Bluer hue works better on light bg.</div>
+    </div>
+
+    <div class="card on-light">
+      <div class="logo-slot">
+        <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="60" font-family="-apple-system, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-2">
+            <tspan fill="#111111">Tekhne</tspan><tspan fill="#14b8a6">AI</tspan>
+          </text>
+        </svg>
+      </div>
+      <div class="meta"><span class="name">Teal AI on light</span><span class="num">06*</span></div>
+      <div class="desc">Deeper teal so it reads on white.</div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
